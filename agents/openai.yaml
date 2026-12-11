@@ -1,0 +1,4 @@
+interface:
+  display_name: "中英文学术润色"
+  short_description: "在保留原意、研究数据及文献引用的前提下，提升中英文学术文本的准确性、严谨性与可读性。"
+  default_prompt: "打开 $academic-editor。"
